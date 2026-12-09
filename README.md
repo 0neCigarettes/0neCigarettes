@@ -1,24 +1,17 @@
-### Hi there, I'm Bram Krisna Danu 👋
+# Hi, I'm Bram
 
-<!-- 🏫 I'm studying at [Information Systems Faculty of Computer Science](http://fik.ubl.ac.id) [University of Bandar Lampung](https://ubl.ac.id)
-- 🔭 I’m looking for part-time in remote job 🏢 -->
-- ⚡ I’m learning with `JavaScript, Node.js, vue.js, Dart/flutter, PHP/Laravel/Lumen, Java, MongoDB, MySQL`
-- 📫 You can reach me via bramkrisna.d@gmail.com 😄
+Full-stack web developer based in Indonesia. I build and maintain web applications end to end: database, API, and user interface.
 
+## What I work on
+- Web applications and APIs with Laravel and Vue.js
+- Backend services in Go with PostgreSQL and Docker
+- Moving legacy systems to current runtimes, carefully
 
-✨ _thanks for coming!_ ✨
+## Stack
+Laravel · PHP · Vue.js · JavaScript · Node.js · Go · PostgreSQL · SQL Server · MySQL · MongoDB · Docker · GitHub Actions · GCP
 
-<!--
-I'm **0neCigarettes/0neCigarettes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Currently
+Deepening DevOps skills: containers, CI/CD, and cloud.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🤔 I’m looking for job with part-time
-- 👯 I’m looking to collaborate on ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-- 📚 Suggest me one book! But i want to read based on my interests.😄
---!>
+## Find me
+[LinkedIn](https://www.linkedin.com/in/bramkrisnadanu/)
